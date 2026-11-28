@@ -1,0 +1,9 @@
+*.sublime-workspace
+*~
+._*
+page.html
+checkver-*.html
+
+
+# APM dependencies
+apm_modules/

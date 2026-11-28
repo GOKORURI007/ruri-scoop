@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - 'main'
+      - 'master'
+    paths:
+      - 'bucket/**/*.json'
+      - 'scripts/**'
+      - '.github/workflows/ci.yml'
+  pull_request:
+    paths:
+      - 'bucket/**/*.json'
+      - 'scripts/**'
+      - '.github/workflows/ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        shell: [powershell, pwsh]
+    defaults:
+      run:
+        shell: ${{ matrix.shell }}
+    steps:
+      - name: Checkout Bucket
+        uses: actions/checkout@v4
+        with:
+          # Need at least 2 commits to properly gather changed files for linting
+          fetch-depth: 2
+          path: 'my_bucket'
+      - name: Checkout Scoop
+        uses: actions/checkout@v4
+        with:
+          repository: ScoopInstaller/Scoop
+          path: 'scoop_core'
+      - name: Install and cache test dependencies
+        uses: potatoqualitee/psmodulecache@v6.3
+        with:
+          modules-to-cache: BuildHelpers, Pester
+          shell: ${{ matrix.shell }}
+      - name: Run tests
+        run: |
+          $env:SCOOP_HOME = (Convert-Path '.\scoop_core')
+          Import-Module Pester -MinimumVersion 5.2.0
+          $pesterConfig = New-PesterConfiguration -Hashtable @{
+              Run    = @{
+                  Path                     = '.\my_bucket'
+                  PassThru                 = $true
+                  FailOnNullOrEmptyForEach = $false
+              }
+              Output = @{ Verbosity = 'Detailed' }
+              Should = @{ ErrorAction = 'Continue' }
+          }
+          $result = Invoke-Pester -Configuration $pesterConfig
+          exit $result.FailedCount
+      - name: Test VS Code menu lifecycle without changing Windows settings
+        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\my_bucket\scripts\vscode\test-win11-menu.ps1
+      - name: Test Zed menu lifecycle without changing Windows settings
+        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\my_bucket\scripts\zed\test-win11-menu.ps1

@@ -1,0 +1,39 @@
+{
+    "version": "3.0.0",
+    "description": "Oh My PPT - Local-first AI presentation workbench",
+    "homepage": "https://github.com/arcsin1/oh-my-ppt",
+    "license": {
+        "identifier": "Apache-2.0",
+        "url": "https://github.com/arcsin1/oh-my-ppt/blob/main/LICENSE"
+    },
+    "url": "https://github.com/arcsin1/oh-my-ppt/releases/download/v3.0.0/oh-my-ppt-3.0.0-win.exe",
+    "hash": "e1f02ae472283c916e6f0cb8e1b168858b06ae591a48709a4843595f7386eccf",
+    "depends": "7zip",
+    "pre_install": [
+        "$nsis = Get-Item \"$dir\\$fname\"",
+        "$stage = Join-Path $env:TEMP (\"ohmyppt-extract-\" + $PID)",
+        "if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }",
+        "New-Item -ItemType Directory -Path $stage | Out-Null",
+        "Push-Location $stage",
+        "& 7z x -y -o\"$stage\" \"$nsis\" '$PLUGINSDIR\\app-64.7z' | Out-Null",
+        "& 7z x -y -o\"$dir\" (Join-Path $stage '$PLUGINSDIR\\app-64.7z') | Out-Null",
+        "Pop-Location",
+        "Remove-Item -Recurse -Force $stage",
+        "Remove-Item -Force \"$nsis\""
+    ],
+    "bin": "ohmyppt.exe",
+    "shortcuts": [
+        [
+            "ohmyppt.exe",
+            "OhMyPPT",
+            "Oh My PPT - Local-first AI presentation workbench"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/arcsin1/oh-my-ppt",
+        "regex": "v([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://github.com/arcsin1/oh-my-ppt/releases/download/v$version/oh-my-ppt-$version-win.exe"
+    }
+}
