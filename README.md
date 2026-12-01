@@ -23,6 +23,7 @@
 | misterdownloadmanager | An open-source, clean-room download manager written from scratch in pure Rust. |
 | oh-my-ppt | Oh My PPT - Local-first AI presentation workbench |
 | openless-no-ime | An open-source, privacy-focused voice-input application |
+| openmausbot | A desktop chat app for running AI agents with access to a virtual machine. |
 | patina | A local-first activity and time tracker. |
 | rssh | SSH client with SFTP, port forwarding, session recording and AI assistance. |
 | sageport | SSH workbench with terminal, SFTP, monitoring, port forwarding, automation, and an AI assistant. |

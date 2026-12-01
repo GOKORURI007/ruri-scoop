@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "0.1.190",
+    "description": "A desktop chat app for running AI agents with access to a virtual machine.",
+    "homepage": "https://github.com/milind-soni/OpenMausBot",
+    "license": "Apache-2.0",
+    "notes": "Use 'scoop update openmausbot' to update this installation.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.190/OpenMausBot-0.1.190-setup.exe",
+            "hash": "0104507dcab9823ec7f91f87c3d17cd902b42012fa0d72d22522084ee5179bb3"
+        }
+    },
+    "depends": "7zip",
+    "pre_install": [
+        "$payload = Join-Path $dir '$PLUGINSDIR\\app-64.7z'",
+        "Expand-7zipArchive -Path \"$dir\\$fname\" -DestinationPath $dir -Switches '-i!$PLUGINSDIR\\app-64.7z -ir!resources\\*' -Removal -ErrorAction Stop",
+        "Expand-7zipArchive -Path $payload -DestinationPath $dir -Removal -ErrorAction Stop",
+        "Remove-Item -LiteralPath (Split-Path $payload) -Force -ErrorAction Stop"
+    ],
+    "bin": "OpenMausBot.exe",
+    "shortcuts": [
+        [
+            "OpenMausBot.exe",
+            "OpenMausBot"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v$version/OpenMausBot-$version-setup.exe"
+            }
+        }
+    }
+}
