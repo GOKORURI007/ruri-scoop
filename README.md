@@ -26,6 +26,7 @@
 | patina | A local-first activity and time tracker. |
 | rssh | SSH client with SFTP, port forwarding, session recording and AI assistance. |
 | sageport | SSH workbench with terminal, SFTP, monitoring, port forwarding, automation, and an AI assistant. |
+| seira | A local-first desktop chat app for running AI agents. |
 | sync-clipboard-gui | Synchronizing the clipboard between different OS. (GUI version) |
 | sync-clipboard | Synchronizing the clipboard between different OS. |
 | vscode | Lightweight but powerful source code editor |
