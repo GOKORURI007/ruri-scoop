@@ -1,12 +1,12 @@
 {
-    "version": "5.12.3",
+    "version": "5.12.6",
     "description": "SSH client and local terminal with file management and AI assistance.",
     "homepage": "https://www.xterminal.cn/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://cdn-office.xterminal.cn/downloads/XTerminal-5.12.3-win-x64-portable.exe#/dl.7z",
-            "hash": "f63ec5988362181256454a5c7f8d270533c98afeacaecaeb74eb1ff9949653ea"
+            "url": "https://cdn-office.xterminal.cn/downloads/XTerminal-5.12.6-win-x64-portable.exe#/dl.7z",
+            "hash": "a36d6864bea7b87c07367e326f09848897e9296f108daa444983f6168d0da207"
         }
     },
     "pre_install": [
