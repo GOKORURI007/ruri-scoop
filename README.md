@@ -20,6 +20,7 @@
 | lan-mouse-latest | A software KVM switch for sharing mouse and keyboard between multiple computers over the network. |
 | maidkit | SSH server management toolkit with a terminal, SFTP, and monitoring. |
 | meatshell | A lightweight, low-memory SSH and terminal client inspired by FinalShell. — 受 FinalShell 启发的轻量、低内存占用 SSH 和终端客户端 |
+| miniserve | Small, self-contained CLI tool for serving files over HTTP. |
 | misterdownloadmanager | An open-source, clean-room download manager written from scratch in pure Rust. |
 | oh-my-ppt | Oh My PPT - Local-first AI presentation workbench |
 | openless-no-ime | An open-source, privacy-focused voice-input application |
