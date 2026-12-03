@@ -25,6 +25,7 @@
 | oh-my-ppt | Oh My PPT - Local-first AI presentation workbench |
 | openless-no-ime | An open-source, privacy-focused voice-input application |
 | patina | A local-first activity and time tracker. |
+| rex | Terminal multiplexer with persistent sessions and remote connections (Windows preview) |
 | rssh | SSH client with SFTP, port forwarding, session recording and AI assistance. |
 | sageport | SSH workbench with terminal, SFTP, monitoring, port forwarding, automation, and an AI assistant. |
 | sync-clipboard-gui | Synchronizing the clipboard between different OS. (GUI version) |
