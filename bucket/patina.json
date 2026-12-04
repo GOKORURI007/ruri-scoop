@@ -1,18 +1,18 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "A local-first activity and time tracker.",
     "homepage": "https://github.com/Ceceliaee/patina",
     "license": "MIT",
     "notes": "Use 'scoop update patina' to update this installation.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.1.0/Patina_2.1.0_x64-setup.exe",
-            "hash": "0561aec2374696f067966075ea7ce15c85c5efaafedcce43055403bac351f721"
+            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.1.1/Patina_2.1.1_x64-setup.exe",
+            "hash": "11514457e1c48b233cbdad8bab065a7a8dd2307853c69792f67f68789e0ca56f"
         },
         "arm64": {
-            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.1.0/Patina_2.1.0_arm64-setup.exe",
-            "hash": "eae7849e90b67caf3d4634fc8decaba4026eeab5f10cf0d679724cf99e906729"
+            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.1.1/Patina_2.1.1_arm64-setup.exe",
+            "hash": "b37f0dccdae231e203ade98cce679ca3b48d81e521297a9c2e2ecd07e729442f"
         }
     },
     "depends": "7zip",
