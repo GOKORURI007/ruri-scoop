@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1-879",
+    "version": "0.1.1-893",
     "description": "Terminal multiplexer with persistent sessions and remote connections (Windows preview)",
     "homepage": "https://superlogical.com/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://dl.superlogical.com/public/rex-win32/preview/Rex-0.1.1-879-x64.exe#/rex.exe",
-            "hash": "da53a245d700a92202a2696087c3f3f898aca61f47499354a548d7060098836b"
+            "url": "https://dl.superlogical.com/public/rex-win32/preview/Rex-0.1.1-893-x64.exe#/rex.exe",
+            "hash": "93479bd83419250bc987f04ad295eb1c8d27eb044bf39f745bfb567bdfc84c0d"
         }
     },
     "bin": "rex.exe",
