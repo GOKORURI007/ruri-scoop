@@ -27,7 +27,6 @@
 | openless-no-ime | An open-source, privacy-focused voice-input application |
 | openmausbot | A desktop chat app for running AI agents with access to a virtual machine. |
 | patina | A local-first activity and time tracker. |
-| pi-roam | Pi Roam - one Pi per person: a personal AI agent server with a worker per session. |
 | rex | Terminal multiplexer with persistent sessions and remote connections (Windows preview) |
 | rssh | SSH client with SFTP, port forwarding, session recording and AI assistance. |
 | sageport | SSH workbench with terminal, SFTP, monitoring, port forwarding, automation, and an AI assistant. |
