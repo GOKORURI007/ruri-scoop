@@ -23,6 +23,7 @@
 | meatshell | A lightweight, low-memory SSH and terminal client inspired by FinalShell. — 受 FinalShell 启发的轻量、低内存占用 SSH 和终端客户端 |
 | misterdownloadmanager | An open-source, clean-room download manager written from scratch in pure Rust. |
 | oh-my-ppt | Oh My PPT - Local-first AI presentation workbench |
+| openbot | AI coworkers that each get their own computer: a browser, files and tools, with every action decided before it happens and recorded after. |
 | openless-no-ime | An open-source, privacy-focused voice-input application |
 | openmausbot | A desktop chat app for running AI agents with access to a virtual machine. |
 | patina | A local-first activity and time tracker. |
