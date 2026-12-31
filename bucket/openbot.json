@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.98.0",
+    "version": "0.98.1",
     "description": "Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
     "homepage": "https://status.openbot.run/",
     "license": {
@@ -10,8 +10,8 @@
     "notes": "PolyForm Noncommercial License 1.0.0: only for noncommercial use. Commercial use requires a separate license from the copyright owner (licenses@openbot.run).",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openbot-hub/openbot/releases/download/v0.98.0/OpenBot-0.98.0-x64.exe#/dl.7z",
-            "hash": "faa61425c0a9500e45f8e6798ba12595c95fa819c63944e3aa5c8421e81cf396"
+            "url": "https://github.com/openbot-hub/openbot/releases/download/v0.98.1/OpenBot-0.98.1-x64.exe#/dl.7z",
+            "hash": "sha512:71e39ab6deaea001d5fe9b2da0acf63b3dde2cd32ca570dfe75024b3efa7b843cdfebc68ba858edc273537d9225570ce8a170c663bdeffba0b92a7b46e3e833b"
         }
     },
     "pre_install": [
