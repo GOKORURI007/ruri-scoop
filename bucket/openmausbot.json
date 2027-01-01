@@ -1,14 +1,14 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.1.227",
+    "version": "0.1.228",
     "description": "A desktop chat app for running AI agents with access to a virtual machine.",
     "homepage": "https://github.com/milind-soni/OpenMausBot",
     "license": "Apache-2.0",
     "notes": "Use 'scoop update openmausbot' to update this installation.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.227/OpenMausBot-0.1.227-setup.exe",
-            "hash": "7794127ca3efd64c39f2be4373726472820600788bc5c9f676188469b4f6b8d2"
+            "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.228/OpenMausBot-0.1.228-setup.exe",
+            "hash": "c9ec205a89d9aa94bdf5b389f5b250cef128eea581b88a6059b3bb56a11b0926"
         }
     },
     "depends": "7zip",
