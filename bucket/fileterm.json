@@ -1,18 +1,18 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "2.3.6-beta.5",
+    "version": "2.3.6-beta.6",
     "description": "Remote workspace for SSH, SFTP, and FTP/FTPS.",
     "homepage": "https://github.com/St0ff3l/fileterm",
     "license": "MIT",
     "notes": "This package tracks the FileTerm beta channel. Requires the Microsoft Edge WebView2 Runtime. Use 'scoop update fileterm' to update.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/St0ff3l/fileterm/releases/download/v2.3.6-beta.5/FileTerm-2.3.6-beta.5-windows-x64-portable.exe#/fileterm-portable.exe",
-            "hash": "e31157ef2e073dcd6c869c5b92ce76047fe931ceb83fae5395fb352b87cb5f27"
+            "url": "https://github.com/St0ff3l/fileterm/releases/download/v2.3.6-beta.6/FileTerm-2.3.6-beta.6-windows-x64-portable.exe#/fileterm-portable.exe",
+            "hash": "4de9b594503580719e548efe87a85162aceaa28a4286c001eb1027ce7242165d"
         },
         "arm64": {
-            "url": "https://github.com/St0ff3l/fileterm/releases/download/v2.3.6-beta.5/FileTerm-2.3.6-beta.5-windows-arm64-portable.exe#/fileterm-portable.exe",
-            "hash": "e3cc3bc35164f56f92fa368be9b6d5821c33918010a93ee4a670b81e625c9544"
+            "url": "https://github.com/St0ff3l/fileterm/releases/download/v2.3.6-beta.6/FileTerm-2.3.6-beta.6-windows-arm64-portable.exe#/fileterm-portable.exe",
+            "hash": "ee95cb8673aa4a13e44d862b30184117f40aa5282e542cd491c373e4d86d79d5"
         }
     },
     "bin": [
