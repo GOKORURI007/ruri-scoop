@@ -9,15 +9,16 @@
 <!-- APPS_TABLE_START -->
 | 应用 | 描述 |
 |------|------|
-| Knowe | Knowe - AI multi-agent group chat application |
 | abgox.scoop-install | Install Scoop apps using configured download proxies |
 | abgox.scoop-update | Update Scoop apps using configured download proxies |
 | archyne | A local-first visual editor for Mermaid diagrams. |
 | capptivo | Free and open-source screen recorder and editor with smart follow-cursor zoom, click-based auto zooms, editor presets, and on-device captions. |
+| deepseek-harness | DeepSeek Harness - Electron desktop shell for the plugin-based Cordis agent harness |
 | drawio | Portable draw.io Desktop with local plugin support |
 | edgeterm | Lightweight terminal, SSH, Telnet, SFTP, FTP and serial client. |
 | fileterm | Remote workspace for SSH, SFTP, and FTP/FTPS. |
 | hanaagent | HanaAgent - a personal AI agent with memory and soul |
+| Knowe | Knowe - AI multi-agent group chat application |
 | lan-mouse-latest | A software KVM switch for sharing mouse and keyboard between multiple computers over the network. |
 | maidkit | SSH server management toolkit with a terminal, SFTP, and monitoring. |
 | meatshell | A lightweight, low-memory SSH and terminal client inspired by FinalShell. — 受 FinalShell 启发的轻量、低内存占用 SSH 和终端客户端 |

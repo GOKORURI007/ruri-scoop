@@ -1,0 +1,56 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "0.4.0-rc.2",
+    "description": "DeepSeek Harness - Electron desktop shell for the plugin-based Cordis agent harness",
+    "homepage": "https://github.com/deepseek-ai/deepseek-harness",
+    "license": {
+        "identifier": "MIT",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/main/LICENSE"
+    },
+    "notes": [
+        "DeepSeek Harness Desktop shares %USERPROFILE%\\.dsh with the dsh CLI and stores Electron app data in %APPDATA%\\@deepseek-ai\\dsh-desktop; uninstalling this package preserves user data.",
+        "Update via 'scoop update deepseek-harness' instead of the built-in NSIS updater.",
+        "To manage Desktop plugins, launch DeepSeek Harness once to initialize %USERPROFILE%\\.dsh\\profiles\\desktop, quit the app completely, then run 'dsh-desktop plugin --profile desktop add <package-or-tgz>'."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/stable/deepseek-harness-0.4.0-rc.2-win-x64.exe#/dl.7z",
+            "hash": "sha512:52b4da23b4df0077a72bcf1ca2f7f6228c55bc58c59e47db7a84ae1508de1a6fb4103853ef959a96660f68f0e3b7bf1a7cc332106f3ba89fcc64717ee736d154"
+        }
+    },
+    "pre_install": [
+        "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
+        "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -Force -ErrorAction SilentlyContinue"
+    ],
+    "bin": [
+        [
+            "DeepSeek Harness.exe",
+            "deepseek-harness"
+        ],
+        [
+            "resources\\runtime\\cli\\bin\\dsh.cmd",
+            "dsh-desktop"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "DeepSeek Harness.exe",
+            "DeepSeek Harness"
+        ]
+    ],
+    "checkver": {
+        "url": "https://download.deepseek.com/dsh-desk/feeds/win-x64/stable.yml",
+        "regex": "(?m)^version:\\s*([\\w.-]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/stable/deepseek-harness-$version-win-x64.exe#/dl.7z",
+                "hash": {
+                    "url": "https://download.deepseek.com/dsh-desk/feeds/win-x64/stable.yml",
+                    "regex": "sha512:\\s*(?:>-\\s*)?$base64"
+                }
+            }
+        }
+    }
+}
