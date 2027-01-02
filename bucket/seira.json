@@ -1,14 +1,14 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.1.252",
+    "version": "0.1.254",
     "description": "A local-first desktop chat app for running AI agents.",
     "homepage": "https://github.com/seira-bot/seira",
     "license": "Apache-2.0",
     "notes": "Use 'scoop update seira' to update this installation.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/seira-bot/seira/releases/download/v0.1.252/Seira-0.1.252-setup.exe",
-            "hash": "a4e755e1e99b4f21a96f84eec3bdf6312ffbcb5acdddebb8918aca7691dad131"
+            "url": "https://github.com/seira-bot/seira/releases/download/v0.1.254/Seira-0.1.254-setup.exe",
+            "hash": "ad02827549703a339cfd96a23ba2a98a2218e50280f20c3ad254e01e689b17b9"
         }
     },
     "depends": "7zip",
